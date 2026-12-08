@@ -1,45 +1,58 @@
-# CadastroApp
-Status: Concluido.
+# CadastroApp — Cadastro de Usuários em Console (C# / .NET)
 
-## 📖Descrição
-Esta aplicação foi desenvolvida inteiramente em C# com .NET para rodar em ambiente de console, utilizando princípios básicos de programação, mas fundamentais para a construção de sistemas eficientes.
+Aplicação de console em C# para cadastrar e listar usuários, com validação das entradas digitadas.
 
-O sistema permite o cadastro de usuários, possibilitando o registro de novas informações de forma estruturada. Além disso, conta com funcionalidades para edição e remoção de dados, garantindo a atualização e manutenção das informações conforme necessário. Também oferece a listagem organizada dos registros armazenados, facilitando a visualização dos dados diretamente no console.
+> **Status:** concluído · projeto de estudo de fundamentos de C# e .NET
 
-Para garantir a integridade das informações, a aplicação implementa validação de entradas, assegurando que os dados informados pelo usuário estejam no formato adequado. Todo o código foi desenvolvido seguindo boas práticas de programação, tornando o sistema modular, organizado e de fácil manutenção.
+## Objetivo
 
-## 📦 Instalação
+Praticar a base de qualquer sistema de cadastro: fluxo de menu, leitura e validação de entrada, armazenamento em memória e listagem dos registros, escrito em C# com o SDK do .NET.
 
-Para instalar o sistema, siga os passos abaixo:
+## Funcionalidades
 
-1. Faça instalação Dotnet
-2. No CMD vai até ao diretorio onde você clonou o app
-3. Inicie com "dotnet run"
+- Identificação do usuário no início (o programa não segue sem um nome)
+- Menu com cadastro, listagem e saída
+- Cadastro de pessoa com validação numérica da idade (`int.TryParse`), repetindo a pergunta até o valor ser válido
+- Listagem dos usuários cadastrados, com aviso quando a lista está vazia
+- Tratamento de opção inválida no menu
 
-## ⚙️ Uso
+## Tecnologias
 
-Para utilizar o sistema, siga os passos abaixo:
+- C#
+- .NET 9 (`net9.0`)
+- Aplicação de console
 
-1. Navegue até a pasta onde você salvou os arquivos do CadastroApp.
-2. Execute o seguinte comando para iniciar o servidor:
+## Estrutura
 
-   ```
-   dotnet run
+```
+CadastroApp/
+├── CadastroApp.csproj
+├── CadastroApp.sln
+└── src/
+    └── CadastroEconsultas.cs   # menu, cadastro e listagem
+```
 
-## 💻 Contribuição e Desenvolvimento
+## Como executar
 
-Contribuições são bem-vindas! Para contribuir com o projeto, siga os passos abaixo:
+Pré-requisito: [.NET SDK 9](https://dotnet.microsoft.com/pt-br/download).
 
-1. Faça testes no seu ambiente local e explore as funcionalidades do sistema.
-2. Verifique quais melhorias e recursos podem ser acrescentados.
-3. Entre em contato conosco através dos nossos canais de atendimento para sugestões ou melhorias.
+```bash
+git clone https://github.com/EvertonSantosBR/CadastroApp.git
+cd CadastroApp
+dotnet run
+```
 
-## 📜 Licença e Direitos Autorais
+## Demonstração
 
-O sistema **CadastroApp** é de uso livre, mas **é ilegal vendê-lo sem a autorização dos criadores**.
+<!-- Substitua por um print ou GIF do terminal -->
+![Execução no terminal](docs/demo.png)
 
-## 📧 Contato e Suporte
+## Próximos passos
 
-Caso precise de mais informações ou tenha dúvidas, entre em contato conosco pelo e-mail:
+- Edição e remoção de cadastros
+- Persistência em arquivo JSON ou banco SQLite
+- Testes unitários com xUnit
 
-- 📧 E-MAIL: (evertnnsantts@gmail.com)
+## Autor
+
+**Everton Ferreira dos Santos** — [LinkedIn](https://www.linkedin.com/in/evertonferreira7/) · [GitHub](https://github.com/EvertonSantosBR)
